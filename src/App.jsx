@@ -1,31 +1,30 @@
-import React from 'react'
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './component/Navbar'
-import Footer from './component/Footer'
-import Home from './pages/Home'
-import Projects from './pages/Projects'
-import About from './pages/About'
-import Contact from './pages/Contact'
-import Skills from './pages/Skills'
-import Certificate from './pages/Certificate'
-
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import Navbar from './component/Navbar';
+import Footer from './component/Footer';
+import Dashboard from './pages/Dashboard';
+import Projects from './pages/Projects';
+import Experience from './pages/Experience';
+import Tools from './pages/Tools';
+import Contact from './pages/Contact';
 
 export default function App() {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-[#f9f9ff]">
       <Navbar />
       <div className="flex-grow">
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/projects" element={<Projects />} />
-          <Route path="/about" element={<About />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/about" element={<Experience />} />
+          <Route path="/tools" element={<Tools />} />
+          <Route path="/skills" element={<Tools />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/skills" element={<Skills />} />
-          <Route path="/certificate" element={<Certificate />} />
         </Routes>
       </div>
       <Footer />
     </div>
-  )
+  );
 }
-

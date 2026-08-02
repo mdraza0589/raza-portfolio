@@ -1,13 +1,6 @@
-import React from 'react'
-import Hero from '../component/Hero'
-import ProjectsGrid from '../component/ProjectsGrid'
-
+import React from 'react';
+import Dashboard from './Dashboard';
 
 export default function Home() {
-    return (
-        <main>
-            <Hero />
-            <ProjectsGrid />
-        </main>
-    )
+  return <Dashboard />;
 }
