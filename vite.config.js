@@ -8,7 +8,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Mohammad Raza Portfolio',
+        name: 'raza',
         short_name: 'Raza',
         description: 'Frontend Developer Portfolio',
         theme_color: '#064e3b',
