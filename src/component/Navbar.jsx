@@ -1,5 +1,6 @@
 import React from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
+import InstallButton from "./InstallButton.jsx";
 
 export default function Navbar() {
   const navigate = useNavigate();
@@ -40,6 +41,7 @@ export default function Navbar() {
               </NavLink>
             ))}
           </nav>
+        <InstallButton />
         </div>
       </header>
 
