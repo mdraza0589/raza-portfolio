@@ -15,19 +15,22 @@ export default function InstallButton() {
 
   const install = () => {
     if (!prompt) return;
-    prompt.prompt(); // Show native install prompt
-    // After user decides, clear the saved prompt
+    prompt.prompt(); 
     prompt.userChoice.then(() => setPrompt(null));
   };
 
-  if (!prompt) return null;
   return (
-    <button
-      onClick={install}
-      className="flex items-center gap-1 text-sm font-medium text-primary bg-primary-container text-on-primary px-3 py-1 rounded-md hover:opacity-90 transition"
-    >
-      <span className="material-symbols-outlined text-base">download</span>
-      Install
-    </button>
+    <div>
+      <button
+        onClick={install}
+        disabled={!prompt}
+        className="flex items-center gap-1 text-sm font-medium text-primary bg-primary-container text-on-primary px-3 py-1 rounded-md hover:opacity-90 transition disabled:opacity-50"
+      >
+        <span className="text-white">Install</span>
+      </button>
+
+      
+    </div>
+
   );
 }
