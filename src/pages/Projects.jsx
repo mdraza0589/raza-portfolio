@@ -179,7 +179,7 @@ export default function Projects() {
       </section>
 
       {/* Filter Controls */}
-      <div className="flex flex-wrap gap-2 md:gap-3 mb-8 animate-fade-in-up stagger-2">
+      <div className="flex flex-nowrap overflow-x-auto gap-2 md:gap-3 mb-8 animate-fade-in-up stagger-2 scrollbar-none">
         {categories.map((cat) => (
           <button
             key={cat.id}
@@ -202,8 +202,8 @@ export default function Projects() {
             key={project.id}
             className={`group bg-white rounded-xl overflow-hidden card-shadow border border-[#bfc9c3]/30 flex flex-col justify-between ${project.colSpan}`}
           >
-            <div className="flex flex-col md:flex-row h-full">
-              <div className="p-5 md:p-6 flex-1 flex flex-col justify-between">
+            <div className="flex flex-row-reverse md:flex-row h-full">
+              <div className="p-3 md:p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <div className="flex justify-between items-start mb-2">
                     <h3 className="text-base md:text-xl font-bold text-[#151c27]">{project.title}</h3>
@@ -211,7 +211,7 @@ export default function Projects() {
                       {project.category === 'mobile' ? 'Mobile' : 'Web'}
                     </span>
                   </div>
-                  <p className="text-xs md:text-sm text-[#575e70] mb-4 leading-relaxed">
+                  <p className="text-xs md:text-sm text-[#575e70] mb-2 md:mb-4 leading-relaxed line-clamp-2 md:line-clamp-none">
                     {project.description}
                   </p>
                 </div>
@@ -227,7 +227,7 @@ export default function Projects() {
                 </div>
               </div>
 
-              <div className="w-full md:w-2/5 min-h-[160px] md:min-h-[220px] overflow-hidden bg-[#e7eefe] relative">
+              <div className="w-1/2 md:w-2/5 min-h-[110px] md:min-h-[220px] overflow-hidden bg-[#e7eefe] relative">
                 <img
                   src={project.image}
                   alt={project.title}
