@@ -19,18 +19,14 @@ export default function InstallButton() {
     prompt.userChoice.then(() => setPrompt(null));
   };
 
+  if (!prompt) return null;
+
   return (
-    <div>
-      <button
-        onClick={install}
-        disabled={!prompt}
-        className="flex items-center gap-1 text-sm font-medium text-primary bg-primary-container text-on-primary px-3 py-1 rounded-md hover:opacity-90 transition disabled:opacity-50"
-      >
-        <span className="text-white">Install</span>
-      </button>
-
-      
-    </div>
-
+    <button
+      onClick={install}
+      className="flex items-center gap-1 text-sm font-medium text-primary bg-[#064e3b] text-white px-3 py-1 rounded-md hover:opacity-90 transition shadow-sm"
+    >
+      <span>Install</span>
+    </button>
   );
 }

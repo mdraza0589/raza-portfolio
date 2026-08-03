@@ -7,10 +7,12 @@ import Projects from './pages/Projects';
 import Experience from './pages/Experience';
 import Tools from './pages/Tools';
 import Contact from './pages/Contact';
+import ScrollToTop from './component/ScrollToTop';
 
 export default function App() {
   return (
     <div className="min-h-screen flex flex-col bg-[#f9f9ff]">
+      <ScrollToTop />
       <Navbar />
       <div className="flex-grow">
         <Routes>

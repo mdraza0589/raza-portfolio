@@ -30,10 +30,9 @@ export default function Navbar() {
                 key={item.path}
                 to={item.path}
                 className={({ isActive }) =>
-                  `text-sm font-medium transition-colors ${
-                    isActive
-                      ? 'text-[#003527] font-bold border-b-2 border-[#003527] pb-1'
-                      : 'text-[#575e70] hover:text-[#003527]'
+                  `text-sm font-medium transition-colors ${isActive
+                    ? 'text-[#003527] font-bold border-b-2 border-[#003527] pb-1'
+                    : 'text-[#575e70] hover:text-[#003527]'
                   }`
                 }
               >
@@ -41,7 +40,7 @@ export default function Navbar() {
               </NavLink>
             ))}
           </nav>
-        <InstallButton />
+          <InstallButton />
         </div>
       </header>
 
@@ -52,8 +51,7 @@ export default function Navbar() {
             key={item.path}
             to={item.path}
             className={({ isActive }) =>
-              `flex flex-col items-center py-1 px-2 rounded-lg transition-colors ${
-                isActive ? 'text-[#003527]' : 'text-[#575e70]'
+              `flex flex-col items-center py-1 px-2 rounded-lg transition-colors ${isActive ? 'text-[#003527] font-bold border-b-2 border-[#003527] pb-1' : 'text-[#575e70]'
               }`
             }
           >

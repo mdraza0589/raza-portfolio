@@ -12,6 +12,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/unicx.png',
     fallbackImg: '/assets/projects/unicx.png',
+    link: 'https://www.unicx.in',
   },
   {
     id: 'vedaro-web',
@@ -23,6 +24,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/vedaro.png',
     fallbackImg: '/assets/projects/vedaro.png',
+    link: 'https://vedaro.in/',
   },
   {
     id: 'basilstar-web',
@@ -34,6 +36,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/basilstar.png',
     fallbackImg: '/assets/projects/basilstar.png',
+    link: 'https://www.basilstar.com/',
   },
   {
     id: 'metawish-web',
@@ -45,6 +48,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/metawish.png',
     fallbackImg: '/assets/projects/metawish.png',
+    link: 'https://metawish.ai/',
   },
   {
     id: 'kisan-seva-web',
@@ -56,6 +60,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/crop.png',
     fallbackImg: '/assets/projects/crop.png',
+    link: 'https://new-kisan-app.vercel.app/user/main/main.html',
   },
   {
     id: 'easeshope-web',
@@ -67,6 +72,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/e-commerce.png',
     fallbackImg: '/assets/projects/e-commerce.png',
+    link: 'https://shopease-mern.vercel.app/',
   },
   {
     id: 'athena-lms-web',
@@ -78,6 +84,7 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/lmsathena.png',
     fallbackImg: '/assets/projects/lmsathena.png',
+    link: 'https://lmsathena.com/',
   },
   {
     id: 'buildora-web',
@@ -89,20 +96,24 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/buildora.png',
     fallbackImg: '/assets/projects/buildora.png',
+    link: 'https://buildora.lmsathena.com/',
   },
 
   // MOBILE APPLICATIONS 
+
   {
-    id: 'athena-k12-mobile',
-    title: 'Athena K12',
+    id: 'youlite-mobile',
+    title: 'Youlite',
     category: 'mobile',
     categoryLabel: 'Mobile Application ',
-    description: 'Developed a cross-platform Learning Management System (LMS) mobile application using React Native, featuring authentication, course management, dashboards, and API integration.',
-    tags: ['React Native', 'Node.js', 'Redux', 'REST API'],
+    description: 'Created a mobile application for managing and exploring lighting products in an e-commerce environment.',
+    tags: ['React Native', 'Node.js', 'E-Commerce API', 'Redux'],
     colSpan: 'md:col-span-6',
-    image: '/assets/MetaExprience.png',
-    fallbackImg: '/assets/projects/e-commerce.png',
+    image: '/assets/projects/youlite.png',
+    fallbackImg: '/assets/projects/youlite.png',
+    link: ''
   },
+
   {
     id: 'basilstar-mobile',
     title: 'Basilstar Mobile',
@@ -113,6 +124,19 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/basilstar.png',
     fallbackImg: '/assets/projects/basilstar.png',
+    link: '',
+  },
+  {
+    id: 'athena-k12-mobile',
+    title: 'Athena K12',
+    category: 'mobile',
+    categoryLabel: 'Mobile Application ',
+    description: 'Developed a cross-platform Learning Management System (LMS) mobile application using React Native, featuring authentication, course management, dashboards, and API integration.',
+    tags: ['React Native', 'Node.js', 'Redux', 'REST API'],
+    colSpan: 'md:col-span-6',
+    image: '/assets/projects/k12.jpg',
+    fallbackImg: '/assets/projects/k12.jpg',
+    link: '',
   },
   {
     id: 'vedaro-mobile',
@@ -124,18 +148,9 @@ const projectsData = [
     colSpan: 'md:col-span-6',
     image: '/assets/projects/vedaro.png',
     fallbackImg: '/assets/projects/vedaro.png',
+    link: ''
   },
-  {
-    id: 'youlite-mobile',
-    title: 'Youlite',
-    category: 'mobile',
-    categoryLabel: 'Mobile Application ',
-    description: 'Created a mobile application for managing and exploring lighting products in an e-commerce environment.',
-    tags: ['React Native', 'Node.js', 'E-Commerce API', 'Redux'],
-    colSpan: 'md:col-span-6',
-    image: '/assets/projects/youlite.png',
-    fallbackImg: '/assets/projects/youlite.png',
-  }
+
 ];
 
 export default function Projects() {
@@ -147,8 +162,8 @@ export default function Projects() {
 
   const categories = [
     { id: 'all', label: 'All Projects' },
-    { id: 'web', label: 'Web Applications' },
     { id: 'mobile', label: 'Mobile Applications ' },
+    { id: 'web', label: 'Web Applications' },
   ];
 
   return (
@@ -184,11 +199,10 @@ export default function Projects() {
           <button
             key={cat.id}
             onClick={() => setActiveFilter(cat.id)}
-            className={`px-4 py-2 rounded-full text-xs md:text-sm font-semibold border transition-colors ${
-              activeFilter === cat.id
-                ? 'bg-[#064e3b] text-white border-[#064e3b] shadow-sm'
-                : 'bg-white text-[#151c27] border-[#bfc9c3] hover:bg-[#f0f3ff]'
-            }`}
+            className={`px-4 py-2 rounded-full text-xs md:text-sm font-semibold border transition-colors ${activeFilter === cat.id
+              ? 'bg-[#064e3b] text-white border-[#064e3b] shadow-sm'
+              : 'bg-white text-[#151c27] border-[#bfc9c3] hover:bg-[#f0f3ff]'
+              }`}
           >
             {cat.label}
           </button>
@@ -211,9 +225,14 @@ export default function Projects() {
                       {project.category === 'mobile' ? 'Mobile' : 'Web'}
                     </span>
                   </div>
-                  <p className="text-xs md:text-sm text-[#575e70] mb-2 md:mb-4 leading-relaxed line-clamp-2 md:line-clamp-none">
+                  <p className="text-xs md:text-sm text-[#575e70] mb-2 md:mb-3 leading-relaxed line-clamp-2 md:line-clamp-none">
                     {project.description}
                   </p>
+                  {project.link && (
+                    <div className="text-[10px] md:text-xs text-[#064e3b] font-mono mb-2 md:mb-4 opacity-75 pointer-events-none truncate flex items-center gap-1 select-none">
+                      <span>{project.link}</span>
+                    </div>
+                  )}
                 </div>
                 <div className="flex flex-wrap gap-1.5 mt-auto">
                   {project.tags.map((tag, i) => (

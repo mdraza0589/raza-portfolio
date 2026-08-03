@@ -170,7 +170,7 @@ export default function Contact() {
                 Whatsapp
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/mohammad-raza-493623237/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors"
