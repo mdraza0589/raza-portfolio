@@ -10,7 +10,7 @@ export default defineConfig({
       includeAssets: ['faviIcon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
         id: '/',
-        name: 'Mohammad Raza Portfolio',
+        name: 'Mohd Raza Portfolio',
         short_name: 'Raza',
         description: 'Full Stack Website and Mobile Application Developer Portfolio',
         theme_color: '#101820',

@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "Mohammad Raza",
+  name: "Mohd Raza",
   role: "Full Stack Website and Mobile Application Developer",
   currentAddress: {
     city: "New Delhi",

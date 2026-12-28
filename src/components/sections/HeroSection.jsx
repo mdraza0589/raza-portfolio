@@ -121,9 +121,7 @@ export default function HeroSection() {
 
             {/* Name */}
             <h1 className="hero-stagger font-display text-[clamp(2.35rem,9vw,5.4rem)] font-semibold leading-[1.0] tracking-[-0.04em] text-[#E8EDF2] break-words">
-              Mohammad
-              <br />
-              Raza<span className="text-[#4C9AFF]">.</span>
+              Mohd Raza<span className="text-[#4C9AFF]">.</span>
             </h1>
 
             {/* Rotating Role Line */}

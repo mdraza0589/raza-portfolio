@@ -1,5 +1,5 @@
 export const PROFILE = {
-  name: "Mohammad Raza",
+  name: "Mohd Raza",
   shortName: "Raza",
   monogram: "MR",
   roleTitle: "Full Stack Website and Mobile Application Developer",
