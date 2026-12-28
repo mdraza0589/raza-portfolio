@@ -8,11 +8,11 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'raza',
+        name: 'Mohammad Raza Portfolio',
         short_name: 'Raza',
-        description: 'Frontend Developer Portfolio',
-        theme_color: '#064e3b',
-        background_color: '#ffffff',
+        description: 'Full Stack Website and Mobile Application Developer Portfolio',
+        theme_color: '#101820',
+        background_color: '#101820',
         display: 'standalone',
         start_url: '/',
         icons: [
@@ -22,6 +22,14 @@ export default defineConfig({
       }
     })
   ],
+  server: {
+    host: true,
+    port: 5173,
+  },
+  preview: {
+    host: true,
+    port: 4173,
+  },
   optimizeDeps: {
     include: [
       'react-icons',

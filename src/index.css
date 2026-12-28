@@ -2,63 +2,161 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --bg-primary: #101820;
+  --bg-secondary: #192630;
+  --bg-card: #202F3A;
+  --text-primary: #E8EDF2;
+  --text-secondary: #8B9BAA;
+  --accent-primary: #4C9AFF;
+  --accent-secondary: #70C1B3;
+  --subtle-highlight: #A7B8CC;
+  --border-subtle: rgba(167, 184, 204, 0.14);
+  --border-hover: rgba(76, 154, 255, 0.42);
+}
+
 @layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
   body {
-    font-family: 'Inter', sans-serif;
-    background-color: #f9f9ff;
-    color: #151c27;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Geist', 'Inter', sans-serif;
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
   }
 }
 
-.material-symbols-outlined {
-  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-  display: inline-block;
-  vertical-align: middle;
-}
-
-.card-shadow {
-  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.03);
-  transition: all 0.3s ease;
-}
-
-.card-shadow:hover, .card-shadow-hover:hover {
-  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.06);
-  transform: translateY(-2px);
-}
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-in-up {
-  opacity: 0;
-  animation: fadeInUp 0.5s cubic-bezier(0.21, 0.6, 0.35, 1.0) forwards;
-}
-
-.stagger-1 { animation-delay: 0.05s; }
-.stagger-2 { animation-delay: 0.1s; }
-.stagger-3 { animation-delay: 0.15s; }
-.stagger-4 { animation-delay: 0.2s; }
-
-.timeline-dot::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
+/* Custom scrollbar */
+::-webkit-scrollbar {
   width: 8px;
   height: 8px;
-  background-color: #064E3B;
-  border-radius: 50%;
+}
+
+::-webkit-scrollbar-track {
+  background: #101820;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #202F3A;
+  border-radius: 4px;
+  border: 2px solid #101820;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4C9AFF;
+}
+
+/* Fine architectural grid background */
+.editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(167, 184, 204, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(167, 184, 204, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle film grain texture overlay */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  opacity: 0.035;
+}
+
+/* Hairline border helpers */
+.border-hairline {
+  border-color: var(--border-subtle);
+}
+
+.border-hairline-strong {
+  border-color: rgba(167, 184, 204, 0.24);
+}
+
+/* Spotlight surface powered by CSS variables (no React re-renders) */
+.spotlight-surface {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.spotlight-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--spot-opacity, 0);
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    520px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(76, 154, 255, 0.11),
+    transparent 65%
+  );
+  z-index: -1;
+}
+
+/* Hide native cursor only when custom cursor is active on fine pointers */
+@media (pointer: fine) and (hover: hover) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"],
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea,
+  body.has-custom-cursor select {
+    cursor: none !important;
+  }
+}
+
+/* Hide scrollbars cleanly where used */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Lenis smooth scrolling integration */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Respect user reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -1,131 +1,134 @@
 export const SITE = {
-    name: "Mohammad Raza",
-    role: "MERN Stack Developer",
-
-    // Address
-    currentAddress: {
-        city: "Indore",
-        state: "Madhya Pradesh",
-        country: "India",
-        pincode: "452010"
-    },
-
-    permanentAddress: {
-        street: "Sarbhoka, Post - Nagpur",
-        city: "District - MCB",
-        state: "Chhattisgarh",
-        country: "India",
-        pincode: "497442"
-    },
-
-    phone: "+91-6268053340",
-    email: "razamohammad0589@example.com",
-    whatsapp: "+916268053340",
-
-
-    github: 'https://github.com/mdraza0589',
-    linkedin: 'https://www.linkedin.com/in/mohammad-raza-493623237/',
-    portfolio: 'https://mdraza0589.github.io/my-portfolio/',
-
-    facebook: 'https://www.facebook.com/Mdraza0589',
-    instagram: 'https://www.instagram.com/i_am_raza_41/',
-    whatsapp: '916268053340',
+  name: "Mohammad Raza",
+  role: "Full Stack Website and Mobile Application Developer",
+  currentAddress: {
+    city: "New Delhi",
+    state: "Delhi",
+    country: "India",
+    pincode: "110025",
+  },
+  phone: "+91 6268053340",
+  email: "razamohammad0589@gmail.com",
+  whatsapp: "916268053340",
+  linkedin: "https://www.linkedin.com/in/mohammad-raza-493623237/",
+  portfolio: "https://raza-portfolio-pink.vercel.app",
+  legacyPortfolio: "https://mdraza0589.github.io/my-portfolio/",
 };
 
-
-
-
 export const SKILLS = [
-    'React', 'Redux', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Cookies', 'Tailwind CSS'
-]
-
-
-export const PROJECTS = [
-    {
-        title: 'Unicx',
-        desc: 'React-based platform with performance optimizations',
-        link: 'https://unicx.in/',
-        image: '/assets/projects/unicx.png'
-    },
-    {
-        title: 'Vedaro',
-        desc: 'Modern web UI with dynamic components',
-        link: 'https://vedaro.in/',
-        image: '/assets/projects/vedaro.png'
-    },
-    {
-        title: 'Basilstart',
-        desc: 'Professional startup website',
-        link: 'https://basilstar.com/',
-        image: '/assets/projects/basilstar.png'
-    },
-    {
-        title: 'Metawish AI',
-        desc: 'Full-stack features & UI components',
-        link: 'https://www.metawish.ai/',
-        image: '/assets/projects/metawish.png'
-    },
-    {
-        title: 'Kisan Seva App',
-        desc: 'Crop details, schemes, and farming info',
-        link: 'https://new-kisan-app.vercel.app/user/main/main.html',
-        image: '/assets/projects/crop.png'
-    },
-    {
-        title: 'E-Commerce Platform',
-        desc: 'Authentication, products, cart, and admin routes',
-        link: 'https://shopease-mern.vercel.app/',
-        image: '/assets/projects/e-commerce.png'
-
-    },
+  "React.js",
+  "React Native",
+  "Expo",
+  "Redux Toolkit",
+  "Tailwind CSS",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "Mongoose",
+  "PostgreSQL",
+  "Prisma",
+  "JWT",
+  "Cookies",
+  "Bcrypt",
 ];
 
-
+export const PROJECTS = [
+  {
+    title: "Athena LMS",
+    desc: "Learning Management System platform.",
+    link: "https://lmsathena.com/",
+    image: "/assets/projects/lmsathena.png",
+  },
+  {
+    title: "BasilStar",
+    desc: "Stock market web platform with structured market views.",
+    link: "https://www.basilstar.com/",
+    image: "/assets/projects/basilstar.png",
+  },
+  {
+    title: "EaseShope",
+    desc: "E-commerce platform with auth, product catalog, cart, and admin routes.",
+    link: "https://shopease-mern.vercel.app/",
+    image: "/assets/projects/e-commerce.png",
+  },
+  {
+    title: "WebStudio",
+    desc: "Website builder platform.",
+    link: "https://webstudio.lmsathena.com/",
+    image: "/assets/projects/webstudio.png",
+  },
+  {
+    title: "Unicx",
+    desc: "Performance-focused React and full-stack web application.",
+    link: "https://www.unicx.in",
+    image: "/assets/projects/unicx.png",
+  },
+  {
+    title: "Vedaro",
+    desc: "Performance-focused React and full-stack web application.",
+    link: "https://vedaro.in/",
+    image: "/assets/projects/vedaro.png",
+  },
+  {
+    title: "Metawish AI",
+    desc: "Performance-focused React and full-stack web application.",
+    link: "https://metawish.ai/",
+    image: "/assets/projects/metawish.png",
+  },
+];
 
 export const MOBILE_APPS = [
-    { title: 'YouLite App', link: 'https://play.google.com/store/apps/details?id=com.youlite.store' },
-    { title: 'Basilstar App', link: '#' },
-    { title: 'Vedaro App', link: '#' },
-]
-
+  {
+    title: "EduLectual",
+    desc: "Cross-platform LMS app with authentication, course management, dashboards, and API integration.",
+    link: "",
+  },
+  {
+    title: "Basilstar",
+    desc: "Stock market mobile app delivering real-time market insights and interactive views.",
+    link: "",
+  },
+  {
+    title: "Vedaro",
+    desc: "Staff management mobile application tailored for jewellery operations.",
+    link: "",
+  },
+  {
+    title: "YouLite",
+    desc: "E-commerce mobile app for browsing and managing lighting products.",
+    link: "https://play.google.com/store/apps/details?id=com.youlite.store",
+  },
+];
 
 export const EXPERIENCE = [
-    {
-        title: 'MERN Stack Developer - Metawish AI',
-        period: 'June 2025 - Present',
-        bullets: [
-            'Built full-stack features using MERN',
-            'Implemented JWT + cookie based authentication',
-            'Created REST APIs and optimized DB queries',
-        ]
-    },
-    {
-        title: 'Frontend Developer Intern - Unified Mentor',
-        period: '5 Feb 2025 - 5 Mar 2025',
-        bullets: [
-            'Built dynamic frontend components using React.js',
-            'Improved UI/UX and responsive layouts using HTML, CSS & JS',
-            'Integrated REST APIs and optimized loading performance'
-        ]
-    }
-]
-
+  {
+    title: "Software Developer - Creditors Academy & LMS Athena",
+    period: "2025 - Present | New Delhi, India",
+    bullets: [
+      "Architected and developed LMS Athena, Athena AI, and EduLectual web and mobile applications using React.js and React Native.",
+      "Designed responsive, pixel-accurate interfaces in Google Stitch and translated them into modular, reusable React and React Native components.",
+      "Built and integrated RESTful APIs with Express.js supporting authentication, user administration, and structured course workflows.",
+      "Implemented JWT authentication, role-based access control (RBAC), and predictable global state management via Redux Toolkit.",
+      "Integrated Model Context Protocol (MCP) to enable AI-driven capabilities and streamlined frontend-to-service connectivity.",
+      "Improved rendering efficiency, component reusability, and API request handling to optimize overall application performance.",
+    ],
+  },
+  {
+    title: "Full Stack Website and Mobile Application Developer - Metawish AI",
+    period: "Indore, India",
+    bullets: [
+      "Developed end-to-end full-stack web applications using MongoDB, Express.js, React.js, and Node.js.",
+      "Built and deployed 3 cross-platform mobile applications using React Native.",
+      "Implemented secure authentication using JWT and HTTP cookies alongside protected routes and role-based access control.",
+    ],
+  },
+];
 
 export const EDUCATION = [
-    {
-        title: 'Bachelor of Technology (B.Tech)',
-        institute: 'IES College of Technology, Bhopal',
-        period: '2021 - 2025',
-        note: 'Completed',
-    },
-    {
-        title: 'Master of Computer Applications (MCA)',
-        institute: 'Patel College of Technology, Bhopal',
-        period: '2025 - Present',
-        note: 'Pursuing',
-    }
-]
-
-
-
-
+  {
+    title: "Bachelor of Technology (B.Tech)",
+    institute: "IES College of Technology, Bhopal, Madhya Pradesh, India",
+    period: "2021 - 2025",
+    note: "Completed",
+  },
+];
