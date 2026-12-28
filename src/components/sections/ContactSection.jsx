@@ -144,7 +144,7 @@ export default function ContactSection({ index = '04', showHeading = true }) {
                 Reach out directly on your preferred platform.
               </h3>
               <p className="mt-3 text-sm text-[#8B9BAA] leading-relaxed">
-                Whether you have a mobile app idea, a full-stack web product, or a role to discuss, I typically respond quickly via email or WhatsApp.
+                Need a mobile app built and deployed to <span className="text-[#E8EDF2]">Play Store &amp; App Store</span>, or a website launched on your custom domain (<span className="font-mono text-[#A7B8CC]">.com, .in, .io</span>, etc.)? Reach out anytime via email or WhatsApp.
               </p>
             </div>
 

@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowDownRight, ArrowUpRight, MapPin } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, MapPin, Smartphone, Globe } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { PROFILE } from '../../data/portfolioData';
 import MagneticButton from '../ui/MagneticButton';
@@ -176,8 +176,20 @@ export default function HeroSection() {
               </MagneticButton>
             </div>
 
+            {/* Deployment Highlights */}
+            <div className="hero-stagger mt-7 flex flex-wrap gap-2.5">
+              <div className="inline-flex items-center gap-2 rounded-md border border-[#70C1B3]/25 bg-[#192630]/80 px-3 py-1.5 font-mono text-[11px] text-[#E8EDF2]">
+                <Smartphone className="h-3.5 w-3.5 shrink-0 text-[#70C1B3]" />
+                <span>{PROFILE.heroDeliveryHighlights[0]}</span>
+              </div>
+              <div className="inline-flex items-center gap-2 rounded-md border border-[#4C9AFF]/25 bg-[#192630]/80 px-3 py-1.5 font-mono text-[11px] text-[#E8EDF2]">
+                <Globe className="h-3.5 w-3.5 shrink-0 text-[#4C9AFF]" />
+                <span>{PROFILE.heroDeliveryHighlights[1]}</span>
+              </div>
+            </div>
+
             {/* Tech Highlights */}
-            <div className="hero-stagger mt-8 sm:mt-11 pt-5 sm:pt-6 border-t border-[#A7B8CC]/12">
+            <div className="hero-stagger mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#A7B8CC]/12">
               <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-5 gap-y-2">
                 {PROFILE.heroTech.map((tech, idx) => (
                   <span

@@ -11,11 +11,15 @@ export const PROFILE = {
   ],
   location: "New Delhi, India",
   intro:
-    "Mobile App Developer specializing in React Native and Expo, with hands-on experience building cross-platform mobile and full-stack web applications focused on performance, scalability, and clean user experience.",
+    "Mobile App Developer specializing in React Native and Expo, building cross-platform mobile apps (deployed to Play Store & App Store) and full-stack websites published with custom domains (.com, .in, .io, etc.).",
+  heroDeliveryHighlights: [
+    "Deploy Mobile Apps on Play Store & App Store",
+    "Publish Websites with Custom Domains (.com, .in, .io)",
+  ],
   aboutParagraphs: [
-    "Mobile App Developer specializing in React Native and Expo, with hands-on experience building cross-platform mobile and full-stack web applications. Proficient in RESTful API integration, Redux Toolkit, JWT/RBAC authentication, and responsive UI engineering.",
+    "Full Stack Website and Mobile Application Developer specializing in React Native, Expo, and React.js. Proficient in RESTful API integration, Redux Toolkit, JWT/RBAC authentication, and responsive UI engineering.",
     "At Creditors Academy & LMS Athena in New Delhi, I architect and develop LMS Athena, Athena AI, and EduLectual web and mobile applications using React.js and React Native - translating Google Stitch designs into modular components and integrating MCP for AI-driven capabilities.",
-    "Previously at Metawish AI in Indore, I worked as a Full Stack Website and Mobile Application Developer, building end-to-end web applications and deploying 3 cross-platform mobile applications with React Native, complete with JWT/HTTP-cookie authentication and role-based access control.",
+    "Beyond development, I handle complete end-to-end launches: deploying mobile apps to Google Play Store and Apple App Store, and publishing production websites with custom domains (.com, .in, .io, etc.). Previously at Metawish AI in Indore, I built end-to-end web applications and deployed 3 cross-platform React Native mobile apps.",
   ],
   email: "razamohammad0589@gmail.com",
   phone: "+91 6268053340",
@@ -269,7 +273,7 @@ export const SKILL_CATEGORIES = [
     index: "03",
     title: "Developer Tools & Cloud",
     description:
-      "Daily version control, API testing, editing, and reliable web hosting platforms.",
+      "Daily version control, API testing, web hosting, custom domain publishing (.com, .in, .io), and Play Store / App Store deployment.",
     items: [
       { name: "Git", iconKey: "git" },
       { name: "GitHub", iconKey: "github" },
@@ -277,6 +281,9 @@ export const SKILL_CATEGORIES = [
       { name: "VS Code", iconKey: "vscode" },
       { name: "Netlify", iconKey: "netlify" },
       { name: "Vercel", iconKey: "vercel" },
+      { name: "Google Play Store", iconKey: "playstore" },
+      { name: "Apple App Store", iconKey: "appstore" },
+      { name: "Custom Domains (.com, .in, .io)", iconKey: "domain" },
     ],
   },
   {
@@ -329,7 +336,7 @@ export const EXPERIENCE_LIST = [
       "Delivered end-to-end full-stack web applications and 3 cross-platform React Native mobile apps.",
     points: [
       "Developed end-to-end full-stack web applications using MongoDB, Express.js, React.js, and Node.js.",
-      "Built and deployed 3 cross-platform mobile applications using React Native.",
+      "Built and deployed 3 cross-platform mobile applications using React Native to Google Play Store and Apple App Store.",
       "Implemented secure authentication using JWT and HTTP cookies alongside protected routes and role-based access control.",
     ],
   },
@@ -347,6 +354,27 @@ export const EDUCATION_LIST = [
   },
 ];
 
+export const DELIVERY_SERVICES = [
+  {
+    id: "mobile-deploy",
+    iconKey: "smartphone",
+    label: "Mobile App Deployment",
+    title: "Deploy Mobile Apps to Play Store & App Store",
+    description:
+      "End-to-end React Native & Expo builds, store listings, signing, testing, and publishing to Google Play Store and Apple App Store.",
+    tags: ["Google Play Store", "Apple App Store", "React Native & Expo"],
+  },
+  {
+    id: "domain-launch",
+    iconKey: "globe",
+    label: "Website Launch & Domains",
+    title: "Publish Websites with Custom Domains (.com, .in, .io)",
+    description:
+      "Production deployment on Vercel & Netlify with custom domain configuration (.com, .in, .io, etc.), SSL, DNS setup, and responsive hosting.",
+    tags: [".com", ".in", ".io", "DNS & SSL"],
+  },
+];
+
 export const CREDENTIALS_LIST = [
   {
     title: "200+ DSA Problems Solved",
@@ -354,9 +382,9 @@ export const CREDENTIALS_LIST = [
     tags: ["Data Structures", "Algorithms"],
   },
   {
-    title: "3 Cross-Platform Mobile Apps",
-    issuer: "Metawish AI, Indore",
-    tags: ["React Native", "Deployment"],
+    title: "Play Store & App Store Deployments",
+    issuer: "3 Cross-Platform Mobile Apps · Metawish AI",
+    tags: ["Play Store", "App Store"],
   },
   {
     title: "LMS Athena, Athena AI & EduLectual",
@@ -364,8 +392,8 @@ export const CREDENTIALS_LIST = [
     tags: ["React.js", "React Native"],
   },
   {
-    title: "MCP AI-Driven Integrations",
-    issuer: "Model Context Protocol",
-    tags: ["AI Workflows", "API Connectivity"],
+    title: "MCP & Custom Domain Launches",
+    issuer: "Model Context Protocol · .com, .in, .io",
+    tags: ["AI Workflows", "Custom Domains"],
   },
 ];

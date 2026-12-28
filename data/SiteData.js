@@ -117,7 +117,7 @@ export const EXPERIENCE = [
     period: "Indore, India",
     bullets: [
       "Developed end-to-end full-stack web applications using MongoDB, Express.js, React.js, and Node.js.",
-      "Built and deployed 3 cross-platform mobile applications using React Native.",
+      "Built and deployed 3 cross-platform mobile applications using React Native to Google Play Store and Apple App Store.",
       "Implemented secure authentication using JWT and HTTP cookies alongside protected routes and role-based access control.",
     ],
   },
