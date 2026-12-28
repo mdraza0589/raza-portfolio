@@ -24,9 +24,8 @@ export const PROFILE = {
   whatsappMessage:
     "Hello Raza,\nI visited your portfolio and I want to connect with you.",
   linkedin: "https://www.linkedin.com/in/mohammad-raza-493623237/",
-  legacyPortfolio: "https://mdraza0589.github.io/my-portfolio/",
   liveSite: "https://raza-portfolio-pink.vercel.app",
-  portrait: "/assets/logo/mine.jpg",
+  portrait: "/assets/logo/raza11.png",
   portraitAlt: "/assets/projects/profile22.jpg",
   heroTech: [
     "React Native",

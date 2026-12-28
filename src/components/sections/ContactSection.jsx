@@ -4,7 +4,6 @@ import {
   Mail,
   Phone,
   MapPin,
-  ArrowUpRight,
   Copy,
   Check,
   Linkedin,
@@ -182,15 +181,6 @@ export default function ContactSection({ index = '04', showHeading = true }) {
                 >
                   <Linkedin className="h-3.5 w-3.5" />
                   <span>LinkedIn</span>
-                </a>
-                <a
-                  href={PROFILE.legacyPortfolio}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md border border-[#A7B8CC]/14 px-3 py-2 font-mono text-[11px] text-[#8B9BAA] transition-colors hover:border-[#A7B8CC]/35 hover:text-[#E8EDF2]"
-                >
-                  <span>Previous Site</span>
-                  <ArrowUpRight className="h-3 w-3" />
                 </a>
               </div>
             </div>

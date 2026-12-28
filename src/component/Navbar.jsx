@@ -264,10 +264,12 @@ export default function Navbar() {
               })}
             </nav>
 
-            <div className="space-y-4 border-t border-[#A7B8CC]/15 pt-6">
+            <div className="space-y-3 border-t border-[#A7B8CC]/15 pt-6">
+              <InstallButton fullWidth />
+
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="flex w-full items-center justify-center gap-2 rounded-md bg-[#4C9AFF] px-4 py-3 text-sm font-semibold text-[#101820] touch-manipulation"
+                className="flex w-full items-center justify-center gap-2 rounded-md border border-[#A7B8CC]/25 bg-[#192630] px-4 py-3 text-sm font-semibold text-[#E8EDF2] touch-manipulation"
               >
                 <span>Email Me</span>
                 <ArrowUpRight className="h-4 w-4" />

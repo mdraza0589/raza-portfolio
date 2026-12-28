@@ -12,7 +12,6 @@ export const SITE = {
   whatsapp: "916268053340",
   linkedin: "https://www.linkedin.com/in/mohammad-raza-493623237/",
   portfolio: "https://raza-portfolio-pink.vercel.app",
-  legacyPortfolio: "https://mdraza0589.github.io/my-portfolio/",
 };
 
 export const SKILLS = [

@@ -7,20 +7,46 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      includeAssets: ['faviIcon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
+        id: '/',
         name: 'Mohammad Raza Portfolio',
         short_name: 'Raza',
         description: 'Full Stack Website and Mobile Application Developer Portfolio',
         theme_color: '#101820',
         background_color: '#101820',
         display: 'standalone',
+        orientation: 'portrait-primary',
         start_url: '/',
+        scope: '/',
         icons: [
-          { src: '/faviIcon.png', sizes: '192x192', type: 'image/png' },
-          { src: '/faviIcon.png', sizes: '512x512', type: 'image/png' }
-        ]
-      }
-    })
+          {
+            src: '/pwa-192x192.png',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any',
+          },
+          {
+            src: '/pwa-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any',
+          },
+          {
+            src: '/pwa-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,ico,svg,woff2}', 'pwa-*.png', 'faviIcon.png'],
+        cleanupOutdatedCaches: true,
+        clientsClaim: true,
+        skipWaiting: true,
+      },
+    }),
   ],
   server: {
     host: true,
@@ -35,7 +61,7 @@ export default defineConfig({
       'react-icons',
       'react-icons/fa',
       'react-icons/si',
-      'react-icons/io5'
-    ]
-  }
+      'react-icons/io5',
+    ],
+  },
 });
