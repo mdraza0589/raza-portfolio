@@ -202,27 +202,23 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right Editorial Portrait Frame */}
+          {/* Right Editorial Cutout Portrait */}
           <div ref={portraitWrapRef} className="lg:col-span-5 xl:col-span-4 flex justify-center lg:justify-end px-2 sm:px-0">
-            <div className="relative w-full max-w-[290px] sm:max-w-[330px] lg:max-w-[360px]">
-              {/* Hairline offset architectural frame */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -right-2 -bottom-2 sm:-right-3 sm:-bottom-3 h-full w-full rounded-xl border border-[#A7B8CC]/15"
-              />
-
-              <div className="hero-portrait-reveal relative overflow-hidden rounded-xl border border-[#A7B8CC]/20 bg-[#192630] shadow-card">
-                <div className="aspect-[4/5] w-full overflow-hidden">
+            <div className="relative w-full max-w-[300px] sm:max-w-[340px] lg:max-w-[380px]">
+              <div className="hero-portrait-reveal relative">
+                {/* Transparent cutout image sitting directly on the page background */}
+                <div className="aspect-[4/5] w-full flex items-end justify-center">
                   <img
                     src={PROFILE.portrait}
                     alt={PROFILE.name}
-                    className="h-full w-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
+                    className="h-full w-full object-contain object-bottom transition-transform duration-700 hover:scale-[1.02]"
                     onError={(e) => {
                       e.currentTarget.src = PROFILE.portraitAlt;
                     }}
                   />
                 </div>
-                <div className="flex items-center justify-between border-t border-[#A7B8CC]/12 bg-[#192630] px-4 py-3">
+                {/* Caption card below portrait (keeps border & surface) */}
+                <div className="flex items-center justify-between rounded-xl border border-[#A7B8CC]/20 bg-[#192630]/90 px-4 py-3 backdrop-blur-sm shadow-subtle">
                   <div>
                     <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#8B9BAA]">
                       Currently Building

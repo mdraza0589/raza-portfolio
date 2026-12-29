@@ -29,7 +29,7 @@ export const PROFILE = {
     "Hello Raza,\nI visited your portfolio and I want to connect with you.",
   linkedin: "https://www.linkedin.com/in/mohammad-raza-493623237/",
   liveSite: "https://raza-portfolio-pink.vercel.app",
-  portrait: "/assets/logo/raza11.png",
+  portrait: "/assets/logo/myhero.png",
   portraitAlt: "/assets/projects/profile22.jpg",
   heroTech: [
     "React Native",
